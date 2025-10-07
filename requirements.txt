@@ -1,0 +1,11 @@
+tensorflow
+keras
+keras-cv
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+tqdm
+kaggle
